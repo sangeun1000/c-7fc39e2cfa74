@@ -6,7 +6,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>My Card — Draft</title>
 <style>
-  :root{--font:"YouandiNewKrText","YouandiNewKrText-VF",-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR",sans-serif}
+  :root{--font:"YouandiNewKr Text","YouandiNewKrText-VF",-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR",sans-serif}
   *{box-sizing:border-box}
   html,body{height:100%;margin:0;overflow:hidden;background:#f1f3f6;color:#000;font-family:var(--font);
     -webkit-font-smoothing:antialiased;user-select:none;-webkit-user-select:none}
@@ -30,7 +30,7 @@
     box-shadow:inset 1.5px 1.5px 1px rgba(255,255,255,.95),inset -1px -1px 1px rgba(255,255,255,.6),inset 0 0 0 1px rgba(255,255,255,.22),inset 0 0 16px rgba(255,255,255,.38),inset 0 -8px 14px -10px rgba(30,45,90,.16),0 0 0 .5px rgba(30,45,90,.16),0 10px 30px rgba(20,30,60,.13),0 2px 5px rgba(20,30,60,.09);
     transition:transform .55s cubic-bezier(.3,1.45,.45,1),opacity .35s ease,filter .4s ease}
   .thumb{flex:none;width:64px;height:64px;border-radius:12px;overflow:hidden;background:#b7b8bb;position:relative}
-  .mq{position:absolute;left:0;right:0;top:0;text-align:center;font:900 23px/21px "YouandiNewKrTitle",var(--font);letter-spacing:-.04em;color:#0b0b0c;animation:mq 7s linear infinite;transform-origin:50% 0}
+  .mq{position:absolute;left:0;right:0;top:0;text-align:center;font:900 23px/21px "YouandiNewKr Title",var(--font);letter-spacing:-.04em;color:#0b0b0c;animation:mq 7s linear infinite;transform-origin:50% 0}
   .mq span{display:block;transform:scaleX(.86)}
   @keyframes mq{to{transform:translateY(-50%)}}
   .t2{background:linear-gradient(115deg,#a9d8f7 0 50%,#f3b7bd 50% 100%)}
@@ -175,7 +175,7 @@ const TW = 1600, TH = 1009, K = TW / 2048, BW = 800, BH = 504, BK = BW / TW;    
 const L = {x: 785, name: 572, num1: 780, num2: 871, date: 1077, capH: 53, label: [785, 1027, 21], maxName: 1500,
   photo: {blue: [73, 278, 655, 915], pink: [82, 280, 644, 897]}, chip: {blue: [1556, 651, 263, 198], pink: [1550, 653, 272, 204]},
   labelColor: {blue: '#f0432e', pink: '#e2261d'}, back: {blue: ['#bfe3fb', '#8fcdf5'], pink: ['#f7d9dc', '#f1b9bd']}};
-const MONO = '"YouandiNewKrText","SF Mono",ui-monospace,Menlo,monospace';
+const MONO = '"YouandiNewKr Text","SF Mono",ui-monospace,Menlo,monospace';
 const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
 const FONT = getComputedStyle(document.body).fontFamily;
 const cv = (w, h) => { const c = document.createElement('canvas'); c.width = w; c.height = h; return c; };
@@ -217,7 +217,7 @@ bodyGeo.translate(0, 0, -CT / 2);
 function drawValues(x, color, who, s) {                        // name, number, issue date (+ red ISSUE DATE label)
   const fpx = L.capH * s / .715;
   x.save(); x.textBaseline = 'alphabetic'; x.font = `500 ${fpx}px ${MONO}`;
-  if (/[^\x00-\x7f]/.test(who.name)) { x.save(); x.font = `700 ${fpx * .94}px "YouandiNewKrTitle","Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",${FONT}`; x.fillText(who.name, L.x * s, (L.name + L.capH) * s, (L.maxName - L.x) * s); x.restore(); }
+  if (/[^\x00-\x7f]/.test(who.name)) { x.save(); x.font = `700 ${fpx * .94}px "YouandiNewKr Title","Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",${FONT}`; x.fillText(who.name, L.x * s, (L.name + L.capH) * s, (L.maxName - L.x) * s); x.restore(); }
   else x.fillText(who.name, L.x * s, (L.name + L.capH) * s, (L.maxName - L.x) * s);
   x.fillText(who.num.slice(0, 9), L.x * s, (L.num1 + L.capH) * s); x.fillText(who.num.slice(10), L.x * s, (L.num2 + L.capH) * s);
   x.fillText(who.date, L.x * s, (L.date + L.capH) * s);
